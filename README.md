@@ -1,4 +1,4 @@
-# IT Help Desk & Technical Support Labs
+﻿# IT Help Desk & Technical Support Labs
 
 Technical portfolio covering IT support, system administration, networking and security through lab scenarios, diagnostic procedures and scripts. Lab documentation describes intended procedures and verification criteria; observed results are recorded only when available.
 
@@ -55,3 +55,26 @@ All technical scenarios follow a structured troubleshooting and incident managem
 - **Document:** Record findings, technical procedures, outcomes and preventive recommendations.
 
 The portfolio emphasizes systematic troubleshooting, evidence-based decision-making, least-privilege access, operational security and clear technical documentation within controlled lab environments.
+## Linux Systems Administration & Troubleshooting
+
+This section covers practical Linux administration, command-line
+operations, system diagnostics, security, and Bash automation.
+
+| Lab | Project | Technical Focus |
+|---|---|---|
+| 039 | File System Administration | Files, directories, symbolic links |
+| 040 | User and Group Administration | Identity and group membership |
+| 041 | File Permissions | chmod, access control |
+| 042 | Process and Resource Management | ps, kill, memory monitoring |
+| 043 | Service Administration | systemctl, journalctl |
+| 044 | Linux Log Analysis | grep, awk, authentication logs |
+| 045 | Network Troubleshooting | Name resolution, routing, sockets |
+| 046 | Bash Scripting and Automation | Loops, conditions, variables |
+| 047 | Storage and Disk Management | df, du, filesystem utilization |
+| 048 | Backup and Recovery | tar, gzip, integrity verification |
+| 049 | SSH Administration and Security | SSH keys, authentication |
+| 050 | Linux Troubleshooting Capstone | Configuration and permissions |
+
+[Explore Linux Administration Labs](./linux-labs/README.md)
+
+
