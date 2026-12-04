@@ -5,37 +5,36 @@ Technical portfolio covering IT support, system administration, networking and s
 ## Projects
 
 | Lab | Project |
-| --- | --- |
-| 001 | [DHCP and Network Connectivity Troubleshooting](labs/001-dhcp-network-troubleshooting.md) |
-| 002 | [PowerShell Diagnostic Toolkit](labs/002-powershell-diagnostics.md) |
-| 003 | [Active Directory Administration](labs/003-active-directory.md) |
-| 004 | [DNS Troubleshooting](labs/004-dns.md) |
-| 005 | [Windows Performance Troubleshooting](labs/005-windows-performance.md) |
-| 006 | [Network Connectivity Diagnostics](labs/006-network-connectivity.md) |
-| 007 | [Windows Event Log Analysis](labs/007-event-logs.md) |
-| 008 | [Linux System Administration](labs/008-linux-admin.md) |
-| 009 | [File Shares and Permissions](labs/009-file-permissions.md) |
-| 010 | [Software Deployment](labs/010-software-deployment.md) |
-| 011 | [Restaurant POS Troubleshooting](labs/011-restaurant-pos.md) |
-| 012 | [Microsoft 365 Support](labs/012-microsoft-365.md) |
-| 013 | [Cybersecurity Incident Investigation](labs/013-security-incident.md) |
-| 014 | [Help Desk Ticket Management](labs/014-ticket-management.md) |
-| 015 | [Remote Desktop Support](labs/015-remote-support.md) |
-| 016 | [Workstation Provisioning](labs/016-workstation-provisioning.md) |
-
-| 017 | [Active Directory Domain Deployment](labs/017-ad-domain.md) |
-| 018 | [Group Policy Administration](labs/018-group-policy.md) |
-| 019 | [Automated Employee Onboarding](labs/019-onboarding.md) |
-| 020 | [VLANs and Network Segmentation](labs/020-vlans.md) |
-| 021 | [Wireshark Packet Analysis](labs/021-wireshark.md) |
-| 022 | [Windows Endpoint Security](labs/022-endpoint-security.md) |
-| 023 | [Virtualization and Home Lab Deployment](labs/023-virtualization.md) |
-| 024 | [Backup and Disaster Recovery](labs/024-backup-recovery.md) |
-| 025 | [Splunk SIEM Investigation](labs/025-splunk.md) |
-| 026 | [Linux Server Administration](labs/026-linux-server.md) |
-| 027 | [Automated Network Monitoring](labs/027-network-monitoring.md) |
-| 028 | [Microsoft Entra ID Administration](labs/028-entra.md) |
-| 029 | [IT Asset Inventory Automation](labs/029-asset-inventory.md) |
+| --- | ---  |
+| 001 | [DHCP and Network Connectivity Troubleshooting](labs/001-dhcp-network-troubleshooting.md)  |
+| 002 | [PowerShell Diagnostic Toolkit](labs/002-powershell-diagnostics.md)  |
+| 003 | [Active Directory Administration](labs/003-active-directory.md)  |
+| 004 | [DNS Troubleshooting](labs/004-dns.md)  |
+| 005 | [Windows Performance Troubleshooting](labs/005-windows-performance.md)  |
+| 006 | [Network Connectivity Diagnostics](labs/006-network-connectivity.md)  |
+| 007 | [Windows Event Log Analysis](labs/007-event-logs.md)  |
+| 008 | [Linux System Administration](labs/008-linux-admin.md)  |
+| 009 | [File Shares and Permissions](labs/009-file-permissions.md)  |
+| 010 | [Software Deployment](labs/010-software-deployment.md)  |
+| 011 | [Restaurant POS Troubleshooting](labs/011-restaurant-pos.md)  |
+| 012 | [Microsoft 365 Support](labs/012-microsoft-365.md)  |
+| 013 | [Cybersecurity Incident Investigation](labs/013-security-incident.md)  |
+| 014 | [Help Desk Ticket Management](labs/014-ticket-management.md)  |
+| 015 | [Remote Desktop Support](labs/015-remote-support.md)  |
+| 016 | [Workstation Provisioning](labs/016-workstation-provisioning.md)  |
+| 017 | [Active Directory Domain Deployment](labs/017-ad-domain.md)  |
+| 018 | [Group Policy Administration](labs/018-group-policy.md)  |
+| 019 | [Automated Employee Onboarding](labs/019-onboarding.md)  |
+| 020 | [VLANs and Network Segmentation](labs/020-vlans.md)  |
+| 021 | [Wireshark Packet Analysis](labs/021-wireshark.md)  |
+| 022 | [Windows Endpoint Security](labs/022-endpoint-security.md)  |
+| 023 | [Virtualization and Home Lab Deployment](labs/023-virtualization.md)  |
+| 024 | [Backup and Disaster Recovery](labs/024-backup-recovery.md)  |
+| 025 | [Splunk SIEM Investigation](labs/025-splunk.md)  |
+| 026 | [Linux Server Administration](labs/026-linux-server.md)  |
+| 027 | [Automated Network Monitoring](labs/027-network-monitoring.md)  |
+| 028 | [Microsoft Entra ID Administration](labs/028-entra.md)  |
+| 029 | [IT Asset Inventory Automation](labs/029-asset-inventory.md)  |
 | 030 | [IT Infrastructure Capstone](labs/030-capstone.md) |
 
 ## Tools
