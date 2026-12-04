@@ -7,7 +7,7 @@ Inspect and restart an authorized lab service.
 On a disposable systemd VM, inspect `systemctl status ssh` (or `sshd`), review `journalctl -u ssh`, and restart only an authorized lab service. Verify status and logs afterward.
 
 ## Status
-VM practice required. Reference execution is not evidence of personal completion.
+**Validation Status:** Pending - requires validation in an isolated Linux virtual machine.
 
 ## Learner evidence
 Record commands, results, root cause (if applicable), and verification after personal practice.
