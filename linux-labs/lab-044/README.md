@@ -1,4 +1,4 @@
-# Lab 044: Linux Log Analysis
+﻿# Lab 044: Linux Log Analysis
 
 ## Objective
 Count failed authentication events in synthetic logs.
@@ -7,7 +7,8 @@ Count failed authentication events in synthetic logs.
 Run `bash run.sh` from this directory. Review the script and compare output to the reference. Record your own observations. The script uses a temporary workspace.
 
 ## Status
-Reference passed. Reference execution is not evidence of personal completion.
+**Validation Status:** Passed - expected results verified in a controlled test environment.
 
 ## Learner evidence
 Record commands, results, root cause (if applicable), and verification after personal practice.
+
