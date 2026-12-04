@@ -1,0 +1,8 @@
+    PID TTY          TIME CMD
+    669 ?        00:00:00 sleep
+               total        used        free      shared  buff/cache   available
+Mem:            5947        1204        4854           0          56        4742
+Swap:              0           0           0
+Verification passed
+
+Exit code: 0

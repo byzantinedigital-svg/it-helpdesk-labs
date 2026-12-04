@@ -1,0 +1,5 @@
+present OK
+absent MISSING
+Verification passed
+
+Exit code: 0

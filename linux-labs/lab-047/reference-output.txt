@@ -1,0 +1,6 @@
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G  7.4M   30G   1% /
+20K	data
+Verification passed
+
+Exit code: 0

@@ -1,0 +1,5 @@
+1fd84914aba013d0f57915b3024dbb623a3e68fd2ec2ed4200233d51e1e91e03  source/file
+1fd84914aba013d0f57915b3024dbb623a3e68fd2ec2ed4200233d51e1e91e03  restored/source/file
+Verification passed
+
+Exit code: 0
