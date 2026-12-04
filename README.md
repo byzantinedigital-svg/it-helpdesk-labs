@@ -57,13 +57,3 @@ Certificate while developing practical technical skills.
 6. Verify functionality.
 
 7. Document findings and resolution.
-
-## Lab Transparency
-
-This portfolio includes AI-assisted training simulations and
-
-hands-on technical exercises. Simulated results are identified
-
-as such. Projects demonstrate my developing technical knowledge,
-
-troubleshooting decisions, and documentation skills.

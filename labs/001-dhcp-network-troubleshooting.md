@@ -239,19 +239,3 @@ The employee confirmed that websites were loading normally.
 - Root cause analysis
 
 - Professional incident documentation
-
-## Lab Transparency
-
-This project was completed as an AI-assisted help desk
-
-simulation. Troubleshooting decisions, command selection,
-
-and initial report writing were performed by the learner,
-
-with AI-assisted instruction, technical feedback, simulated
-
-diagnostic results, and documentation refinement.
-
-The incident and its resolution results are simulated and
-
-do not represent a production environment.
