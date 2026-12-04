@@ -1,28 +1,20 @@
-\# Lab 001 — DHCP and Network Connectivity Troubleshooting
+﻿# Lab 001 — DHCP and Network Connectivity Troubleshooting
 
+## Incident Overview
 
+- Date: December 4, 2026
 
-\## Incident Overview
+- Ticket ID: HD-001
 
+- Environment: Windows Workstation
 
+- Classification: Simulated Help Desk Incident
 
-\- Date: December 4, 2026
+- Priority: P3 — Single Workstation Affected
 
-\- Ticket ID: HD-001
+- Status: Resolved
 
-\- Environment: Windows Workstation
-
-\- Classification: Simulated Help Desk Incident
-
-\- Priority: P3 — Single Workstation Affected
-
-\- Status: Resolved
-
-
-
-\## Executive Summary
-
-
+## Executive Summary
 
 Following a structured investigative troubleshooting methodology,
 
@@ -36,21 +28,13 @@ service operation, obtained a valid DHCP lease, and verified
 
 network functionality.
 
-
-
-\## 1. Initial Findings
-
-
+## 1. Initial Findings
 
 The employee reported that their workstation was connected to
 
 the network but unable to access websites.
 
-
-
-\### Diagnostic Commands
-
-
+### Diagnostic Commands
 
 ```powershell
 
@@ -60,59 +44,37 @@ Get-NetIPConfiguration
 
 ```
 
-
-
-\### Initial Results
-
-
+### Initial Results
 
 | Configuration | Result |
-
 | --- | --- |
-
 | IPv4 Address | 169.254.32.17 |
-
 | Subnet Mask | 255.255.0.0 |
-
 | Default Gateway | Missing |
-
 | DHCP Enabled | Yes |
-
 | DNS Server | Missing |
-
-
 
 The APIPA address indicated that the workstation had failed
 
 to obtain a valid DHCP lease.
 
-
-
 Other employees were accessing network resources normally,
 
 suggesting a localized connectivity issue.
 
-
-
 An initial DHCP renewal attempt returned a timeout error.
 
+## 2. Physical Connectivity Investigation
 
+- Confirmed the Ethernet cable was securely connected.
 
-\## 2. Physical Connectivity Investigation
+- Verified the network adapter link light was illuminated.
 
+- Confirmed the switch port was active.
 
+- Verified other workstations on the switch operated normally.
 
-\- Confirmed the Ethernet cable was securely connected.
-
-\- Verified the network adapter link light was illuminated.
-
-\- Confirmed the switch port was active.
-
-\- Verified other workstations on the switch operated normally.
-
-\- Tested a known working Ethernet cable without improvement.
-
-
+- Tested a known working Ethernet cable without improvement.
 
 These findings reduced the likelihood of physical connectivity
 
@@ -120,11 +82,7 @@ faults and supported further investigation of workstation
 
 services and network configuration.
 
-
-
-\## 3. DHCP Client Service Investigation
-
-
+## 3. DHCP Client Service Investigation
 
 ```powershell
 
@@ -132,35 +90,21 @@ Get-Service -Name Dhcp | Select-Object Name, Status, StartType
 
 ```
 
-
-
 The DHCP Client service was found to be stopped.
 
-
-
-\### Root Cause
-
-
+### Root Cause
 
 The stopped DHCP Client service prevented the workstation
 
 from obtaining a valid DHCP lease.
 
-
-
 The underlying reason the service stopped was not established.
 
-
-
-\## 4. Corrective Action
-
-
+## 4. Corrective Action
 
 The following commands were selected to restore service
 
 operation and obtain a valid DHCP lease:
-
-
 
 ```powershell
 
@@ -172,35 +116,19 @@ ipconfig /all
 
 ```
 
-
-
-\### Restored Network Configuration
-
-
+### Restored Network Configuration
 
 | Configuration | Result |
-
 | --- | --- |
-
 | IPv4 Address | 192.168.10.47 |
-
 | Subnet Mask | 255.255.255.0 |
-
 | Default Gateway | 192.168.10.1 |
-
 | DHCP Server | 192.168.10.5 |
-
 | DNS Server | 192.168.10.10 |
 
+## 5. Resolution Verification
 
-
-\## 5. Resolution Verification
-
-
-
-\### DHCP Client Service
-
-
+### DHCP Client Service
 
 ```powershell
 
@@ -208,45 +136,29 @@ Get-Service -Name Dhcp | Select-Object Name, Status, StartType
 
 ```
 
-
-
 Result: Running, with Automatic startup configured.
 
-
-
-\### Local Gateway Connectivity
-
-
+### Local Gateway Connectivity
 
 ```powershell
 
 $gw = (Get-NetIPConfiguration | Where-Object {
 
-&#x20;   $\_.IPv4DefaultGateway -ne $null
+    $_.IPv4DefaultGateway -ne $null
 
 }).IPv4DefaultGateway.NextHop
-
-
 
 Test-NetConnection -ComputerName $gw -InformationLevel Detailed
 
 ```
 
-
-
 Result: Successful ICMP response from the default gateway.
-
-
 
 Note: Systems with multiple active gateways may require
 
 additional interface filtering.
 
-
-
-\### External IP Connectivity
-
-
+### External IP Connectivity
 
 ```powershell
 
@@ -254,15 +166,9 @@ Test-NetConnection -ComputerName 8.8.8.8 -InformationLevel Detailed
 
 ```
 
-
-
 Result: Successful ICMP response from an external IP address.
 
-
-
-\### DNS Name Resolution
-
-
+### DNS Name Resolution
 
 ```powershell
 
@@ -270,15 +176,9 @@ Resolve-DnsName -Name example.com -Type A
 
 ```
 
-
-
 Result: Successful IPv4 name resolution.
 
-
-
-\### HTTPS Port Connectivity
-
-
+### HTTPS Port Connectivity
 
 ```powershell
 
@@ -286,83 +186,61 @@ Test-NetConnection -ComputerName example.com -Port 443
 
 ```
 
-
-
 Result: TcpTestSucceeded returned True.
 
-
-
-\### End-User Verification
-
-
+### End-User Verification
 
 The employee confirmed that websites were loading normally.
 
+## 6. Preventive Recommendations
 
+- Verify DHCP Client service startup configuration.
 
-\## 6. Preventive Recommendations
+- Review Windows System and Service Control Manager logs.
 
+- Monitor for recurring DHCP lease failures.
 
+- Document and escalate recurring service interruptions.
 
-\- Verify DHCP Client service startup configuration.
+## 7. Lessons Learned
 
-\- Review Windows System and Service Control Manager logs.
+- A 169.254.x.x address is an important indicator of
 
-\- Monitor for recurring DHCP lease failures.
+  DHCP address assignment failure.
 
-\- Document and escalate recurring service interruptions.
+- Establish the scope of an incident before making changes.
 
+- Use the least disruptive corrective action necessary.
 
+- Verify functionality before closing a support ticket.
 
-\## 7. Lessons Learned
+- Distinguish an identified fault from its underlying cause.
 
+- Successful TCP port connectivity alone does not prove
 
+  application-level functionality.
 
-\- A 169.254.x.x address is an important indicator of
+## 8. Technical Skills Demonstrated
 
-&#x20; DHCP address assignment failure.
+- Windows troubleshooting
 
-\- Establish the scope of an incident before making changes.
+- PowerShell
 
-\- Use the least disruptive corrective action necessary.
+- TCP/IP networking
 
-\- Verify functionality before closing a support ticket.
+- DHCP and APIPA analysis
 
-\- Distinguish an identified fault from its underlying cause.
+- DNS diagnostics
 
-\- Successful TCP port connectivity alone does not prove
+- Windows service administration
 
-&#x20; application-level functionality.
+- Network connectivity verification
 
+- Root cause analysis
 
+- Professional incident documentation
 
-\## 8. Technical Skills Demonstrated
-
-
-
-\- Windows troubleshooting
-
-\- PowerShell
-
-\- TCP/IP networking
-
-\- DHCP and APIPA analysis
-
-\- DNS diagnostics
-
-\- Windows service administration
-
-\- Network connectivity verification
-
-\- Root cause analysis
-
-\- Professional incident documentation
-
-
-
-\## Lab Transparency
-
-
+## Lab Transparency
 
 This project was completed as an AI-assisted help desk
 
@@ -374,9 +252,6 @@ with AI-assisted instruction, technical feedback, simulated
 
 diagnostic results, and documentation refinement.
 
-
-
 The incident and its resolution results are simulated and
 
 do not represent a production environment.
-
