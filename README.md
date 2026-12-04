@@ -37,14 +37,12 @@ Technical portfolio covering IT support, system administration, networking and s
 | 029 | [IT Asset Inventory Automation](labs/029-asset-inventory.md)  |
 | 030 | [IT Infrastructure Capstone](labs/030-capstone.md) |
 
-## Tools
+## PowerShell Automation & Diagnostic Tools
 
-- [PowerShell diagnostic toolkit](scripts/Get-SupportDiagnostics.ps1) — diagnostic script for Windows; execution results are not included.
-
-- [AD onboarding automation](scripts/New-LabUsers.ps1) — disabled synthetic accounts with dry-run support.
-- [Endpoint monitoring](scripts/Test-LabEndpoint.ps1) — timestamped TCP checks.
-- [Asset inventory](scripts/Get-LabInventory.ps1) — local CIM inventory.
-
+- [Windows Diagnostic Toolkit](scripts/Get-SupportDiagnostics.ps1) - Collects workstation diagnostic information to support systematic troubleshooting.
+- [Active Directory Onboarding Automation](scripts/New-LabUsers.ps1) - Automates account provisioning with duplicate detection and dry-run safeguards.
+- [Network Endpoint Monitoring](scripts/Test-LabEndpoint.ps1) - Evaluates TCP connectivity and generates timestamped monitoring records.
+- [IT Asset Inventory](scripts/Get-LabInventory.ps1) - Collects hardware and operating system information using CIM for asset management.
 ## Methodology
 
 Identify scope, collect evidence, test a hypothesis, implement approved changes, verify and document. Lab scenarios are not production incidents.
