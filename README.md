@@ -23,9 +23,28 @@ Technical portfolio covering IT support, system administration, networking and s
 | 015 | [Remote Desktop Support](labs/015-remote-support.md) |
 | 016 | [Workstation Provisioning](labs/016-workstation-provisioning.md) |
 
+| 017 | [Active Directory Domain Deployment](labs/017-ad-domain.md) |
+| 018 | [Group Policy Administration](labs/018-group-policy.md) |
+| 019 | [Automated Employee Onboarding](labs/019-onboarding.md) |
+| 020 | [VLANs and Network Segmentation](labs/020-vlans.md) |
+| 021 | [Wireshark Packet Analysis](labs/021-wireshark.md) |
+| 022 | [Windows Endpoint Security](labs/022-endpoint-security.md) |
+| 023 | [Virtualization and Home Lab Deployment](labs/023-virtualization.md) |
+| 024 | [Backup and Disaster Recovery](labs/024-backup-recovery.md) |
+| 025 | [Splunk SIEM Investigation](labs/025-splunk.md) |
+| 026 | [Linux Server Administration](labs/026-linux-server.md) |
+| 027 | [Automated Network Monitoring](labs/027-network-monitoring.md) |
+| 028 | [Microsoft Entra ID Administration](labs/028-entra.md) |
+| 029 | [IT Asset Inventory Automation](labs/029-asset-inventory.md) |
+| 030 | [IT Infrastructure Capstone](labs/030-capstone.md) |
+
 ## Tools
 
 - [PowerShell diagnostic toolkit](scripts/Get-SupportDiagnostics.ps1) — diagnostic script for Windows; execution results are not included.
+
+- [AD onboarding automation](scripts/New-LabUsers.ps1) — disabled synthetic accounts with dry-run support.
+- [Endpoint monitoring](scripts/Test-LabEndpoint.ps1) — timestamped TCP checks.
+- [Asset inventory](scripts/Get-LabInventory.ps1) — local CIM inventory.
 
 ## Methodology
 
