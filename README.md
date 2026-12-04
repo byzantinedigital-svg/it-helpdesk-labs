@@ -43,6 +43,15 @@ Technical portfolio covering IT support, system administration, networking and s
 - [Active Directory Onboarding Automation](scripts/New-LabUsers.ps1) - Automates account provisioning with duplicate detection and dry-run safeguards.
 - [Network Endpoint Monitoring](scripts/Test-LabEndpoint.ps1) - Evaluates TCP connectivity and generates timestamped monitoring records.
 - [IT Asset Inventory](scripts/Get-LabInventory.ps1) - Collects hardware and operating system information using CIM for asset management.
-## Methodology
+## Technical Methodology
 
-Identify scope, collect evidence, test a hypothesis, implement approved changes, verify and document. Lab scenarios are not production incidents.
+All technical scenarios follow a structured troubleshooting and incident management framework:
+
+- **Identify:** Establish the scope, symptoms, affected systems and business impact.
+- **Investigate:** Collect diagnostic data, analyze system logs and identify potential root causes.
+- **Diagnose:** Develop and test hypotheses using appropriate technical tools.
+- **Remediate:** Implement authorized solutions while minimizing operational disruption.
+- **Validate:** Verify system functionality, connectivity and security following remediation.
+- **Document:** Record findings, technical procedures, outcomes and preventive recommendations.
+
+The portfolio emphasizes systematic troubleshooting, evidence-based decision-making, least-privilege access, operational security and clear technical documentation within controlled lab environments.
