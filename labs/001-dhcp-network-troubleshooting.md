@@ -1,4 +1,4 @@
-﻿# Lab 001 — DHCP and Network Connectivity Troubleshooting
+# Lab 001 — DHCP and Network Connectivity Troubleshooting
 
 ## Incident Overview
 

@@ -1,4 +1,4 @@
-﻿# IT Help Desk & Technical Support Labs
+# IT Help Desk & Technical Support Labs
 
 ## About This Portfolio
 
