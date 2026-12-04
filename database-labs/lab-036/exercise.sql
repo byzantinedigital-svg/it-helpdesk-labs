@@ -1,0 +1,1 @@
+CREATE TABLE audit(user_id INTEGER, action TEXT); INSERT INTO audit VALUES (1,'login_failed'),(1,'login_failed'),(2,'login_ok'),(1,'login_failed'); SELECT user_id,COUNT(*) FROM audit WHERE action='login_failed' GROUP BY user_id HAVING COUNT(*)>=3;
