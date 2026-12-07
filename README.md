@@ -1,6 +1,49 @@
-﻿# IT Help Desk & Technical Support Labs
+﻿<p align="center">
+  <img src="assets/banner.svg" alt="Byzantine Digital - IT Infrastructure and Security" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/PowerShell-2563EB?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/Networking-475569?style=flat-square&logoColor=white" alt="Networking">
+  <img src="https://img.shields.io/badge/Cybersecurity-1E3A5F?style=flat-square&logoColor=white" alt="Cybersecurity">
+  <img src="https://img.shields.io/badge/Active_Directory-0369A1?style=flat-square&logoColor=white" alt="Active Directory">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Google-IT_Support_Professional_Certificate-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google IT Support Professional Certificate">
+</p>
+
+---
+
+## Professional Overview
+
+**Kris Pierce | Google IT Support Professional Certificate**
+
+Technical portfolio focused on IT support, infrastructure, systems administration, networking, automation and cybersecurity.
+
+### Portfolio at a Glance
+
+| Core IT Labs | Linux Labs | PowerShell Utilities |
+| :---: | :---: | :---: |
+| 30 | 12 | 4 |
+
+### Quick Navigation
+
+<p align="center">
+  <a href="#projects">IT Projects</a> |
+  <a href="#powershell-automation--diagnostic-tools">PowerShell Automation</a> |
+  <a href="#technical-methodology">Technical Methodology</a> |
+  <a href="#linux-systems-administration--troubleshooting">Linux Administration</a>
+</p>
+
+---
 
 Technical portfolio covering IT support, system administration, networking and security through lab scenarios, diagnostic procedures and scripts. Lab documentation describes intended procedures and verification criteria; observed results are recorded only when available.
+
+
+---
 
 ## Projects
 
@@ -37,12 +80,18 @@ Technical portfolio covering IT support, system administration, networking and s
 | 029 | [IT Asset Inventory Automation](labs/029-asset-inventory.md)  |
 | 030 | [IT Infrastructure Capstone](labs/030-capstone.md) |
 
+
+---
+
 ## PowerShell Automation & Diagnostic Tools
 
 - [Windows Diagnostic Toolkit](scripts/Get-SupportDiagnostics.ps1) - Collects workstation diagnostic information to support systematic troubleshooting.
 - [Active Directory Onboarding Automation](scripts/New-LabUsers.ps1) - Automates account provisioning with duplicate detection and dry-run safeguards.
 - [Network Endpoint Monitoring](scripts/Test-LabEndpoint.ps1) - Evaluates TCP connectivity and generates timestamped monitoring records.
 - [IT Asset Inventory](scripts/Get-LabInventory.ps1) - Collects hardware and operating system information using CIM for asset management.
+
+---
+
 ## Technical Methodology
 
 All technical scenarios follow a structured troubleshooting and incident management framework:
@@ -55,6 +104,9 @@ All technical scenarios follow a structured troubleshooting and incident managem
 - **Document:** Record findings, technical procedures, outcomes and preventive recommendations.
 
 The portfolio emphasizes systematic troubleshooting, evidence-based decision-making, least-privilege access, operational security and clear technical documentation within controlled lab environments.
+
+---
+
 ## Linux Systems Administration & Troubleshooting
 
 This section covers practical Linux administration, command-line
@@ -76,5 +128,6 @@ operations, system diagnostics, security, and Bash automation.
 | 050 | Linux Troubleshooting Capstone | Configuration and permissions |
 
 [Explore Linux Administration Labs](./linux-labs/README.md)
+
 
 
